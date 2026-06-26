@@ -1,0 +1,27 @@
+{
+  "name": "grokimagine15-ai",
+  "version": "0.1.0",
+  "description": "Grok Imagine 1.5 metadata and integration helper package for Grok Imagine 1.5 workflows for https://grokimagine15.ai.",
+  "homepage": "https://grokimagine15.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/youram470-art/grokimagine15-ai-npm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/youram470-art/grokimagine15-ai-npm/issues"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "grokimagine15.ai",
+    "grok-imagine-1-5",
+    "metadata",
+    "integration",
+    "seo"
+  ]
+}
